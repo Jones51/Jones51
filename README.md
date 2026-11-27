@@ -14,16 +14,27 @@ I am a **Computer Engineer** with over **6 years of experience** in development 
 ## 🛠️ Technical Skills  
 
 - **Languages & Frameworks:** Python (Pandas, NumPy, Selenium, Django, Flask), SQL, VBA, Power Query, DAX
-- **Databases:** BigQuery, PostgreSQL, MySQL, Oracle, MongoDB, Supabase
+- **Databases:** BigQuery, PostgreSQL, MySQL, Oracle, MongoDB, Supabase, DuckDB
 - **Big Data & ETL:** Spark, Databricks, Data Lake, Kestra, N8N, PowerApps
+- **Data Transformation & Quality:** dbt (sources, models, tests, docs, lineage), automated data validation
+- **CI/CD & Testing:** GitHub Actions, pytest, Ruff, uv
 - **Data Visualization:** Power BI, Looker, Tableau, Dash, Plotly  
 - **Cloud & Architecture:** AWS, Azure (AZ-900), Messaging, Scalable Systems  
+- **AI-Assisted Development:** Claude Code (parallel agent workflows)
 - **Tools & Versioning:** Git, GitHub, GitLab, JIRA, BPMN  
 - **Languages:** English (Advanced)  
 
 ---
 
 ## 📊 Featured Projects  
+
+- 🇧🇷 **[Brazil Economic Indicators Pipeline](https://github.com/Jones51/indicadores-br)** - Python + dbt + DuckDB pipeline over Central Bank and IBGE public data  
+  - Incremental ingestion with weekly reconciliation, automated tests and CI/CD on GitHub Actions  
+  - [Live dashboard](https://jones51.github.io/indicadores-br/dashboard/) · [dbt docs](https://jones51.github.io/indicadores-br/)  
+
+- 🧱 **[Automated Job Posting Pipeline](https://github.com/Jones51/dbt-duckdb-pipeline)** - dbt + DuckDB pipeline over ~692k job postings  
+  - Tested marts, rebuilt and republished by GitHub Actions on every push and every week  
+  - [dbt docs](https://jones51.github.io/dbt-duckdb-pipeline/)  
 
 - 📈 **KPI Dashboard in Power BI** - Extraction via RPA (Python), data processing, and integration  
   - Full ETL automation and interactive visualization  
