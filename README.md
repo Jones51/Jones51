@@ -20,7 +20,7 @@ I am a **Computer Engineer** with over **6 years of experience** in development 
 - **CI/CD & Testing:** GitHub Actions, pytest, Ruff, uv
 - **Data Visualization:** Power BI, Looker, Tableau, Dash, Plotly  
 - **Cloud & Architecture:** AWS, Azure (AZ-900), Messaging, Scalable Systems  
-- **AI-Assisted Development:** Claude Code (parallel agent workflows)
+- **AI-Assisted Development:** Orca IDE, Claude Code (parallel agent workflows)
 - **Tools & Versioning:** Git, GitHub, GitLab, JIRA, BPMN  
 - **Languages:** English (Advanced)  
 
