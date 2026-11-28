@@ -1,6 +1,6 @@
 # 👋 Hi, I'm João Marcos Antunes  
 
-💻 **Data Engineer | Backend Developer | RPA | Digital Transformation Projects** 
+💻 **Data Analyst/Engineer | Python | BI | IA** 
 
 🚀 Passionate about technology, data, automation, and data analysis to generate strategic insights.  
 
