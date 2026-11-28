@@ -1,65 +1,81 @@
-# 👋 Hi, I'm João Marcos Antunes  
+# Hi, I'm João Marcos Antunes 👋
 
-💻 **Data Analyst/Engineer | Python | BI | IA** 
+**Data Engineer & Data Analyst** · SQL · Python · dbt · Power BI · BigQuery · Azure
 
-🚀 Passionate about technology, data, automation, and data analysis to generate strategic insights.  
+I build ETL/ELT pipelines and turn their output into dashboards that support decisions. Computer Engineer with 6+ years of experience across energy, telecom, finance, tax and logistics. Based in Sorocaba, Brazil (UTC−3).
 
----
+## Main tools
 
-## 📌 About Me  
-I am a **Computer Engineer** with over **6 years of experience** in development and digital transformation, working in sectors such as **Logistics, Finance, Tax, and Telecom**. I have expertise in **data engineering, backend development, process automation, and data visualization**, always focused on building scalable and innovative solutions.  
+| Area | Tools |
+| --- | --- |
+| Languages | SQL, Python (Pandas, NumPy), DAX |
+| Transformation & quality | dbt, DuckDB, data tests |
+| Warehouses & databases | Google BigQuery, PostgreSQL, MongoDB |
+| Orchestration & CI/CD | Kestra, GitHub Actions |
+| BI | Power BI, Power Query |
+| Cloud | Azure (AZ-900) |
 
----
+## Featured projects
 
-## 🛠️ Technical Skills  
+### [Brazil Economic Indicators Pipeline](https://github.com/Jones51/indicadores-br)
+Selic, inflation (IPCA) and USD/BRL from official APIs: incremental load, weekly reconciliation, tests and CI.
+[Live dashboard](https://jones51.github.io/indicadores-br/dashboard/) · [dbt docs](https://jones51.github.io/indicadores-br/)
 
-- **Languages & Frameworks:** Python (Pandas, NumPy, Selenium, Django, Flask), SQL, VBA, Power Query, DAX
-- **Databases:** BigQuery, PostgreSQL, MySQL, Oracle, MongoDB, Supabase, DuckDB
-- **Big Data & ETL:** Spark, Databricks, Data Lake, Kestra, N8N, PowerApps
-- **Data Transformation & Quality:** dbt (sources, models, tests, docs, lineage), automated data validation
-- **CI/CD & Testing:** GitHub Actions, pytest, Ruff, uv
-- **Data Visualization:** Power BI, Looker, Tableau, Dash, Plotly  
-- **Cloud & Architecture:** AWS, Azure (AZ-900), Messaging, Scalable Systems  
-- **AI-Assisted Development:** Orca IDE, Claude Code (parallel agent workflows)
-- **Tools & Versioning:** Git, GitHub, GitLab, JIRA, BPMN  
-- **Languages:** English (Advanced)  
+```mermaid
+flowchart LR
+    A["Central Bank + IBGE APIs"] --> B["Python ingestion"]
+    B --> C[("DuckDB")]
+    C --> D["dbt models + tests"]
+    D --> E["Dashboard + docs"]
+```
 
----
+### [Job Postings Pipeline](https://github.com/Jones51/dbt-duckdb-pipeline)
+dbt + DuckDB marts over ~692k job postings, rebuilt by GitHub Actions on every push and every week.
+Built following Luke Barousse's [dbt course](https://www.youtube.com/watch?v=1Bf049kXV2g).
+[dbt docs](https://jones51.github.io/dbt-duckdb-pipeline/)
 
-## 📊 Featured Projects  
+```mermaid
+flowchart LR
+    A[("Parquet files")] --> B["dbt staging"]
+    B --> C["dbt marts + tests"]
+    C --> D[("Published DuckDB")]
+```
 
-- 🇧🇷 **[Brazil Economic Indicators Pipeline](https://github.com/Jones51/indicadores-br)** - Python + dbt + DuckDB pipeline over Central Bank and IBGE public data  
-  - Incremental ingestion with weekly reconciliation, automated tests and CI/CD on GitHub Actions  
-  - [Live dashboard](https://jones51.github.io/indicadores-br/dashboard/) · [dbt docs](https://jones51.github.io/indicadores-br/)  
+### [Kestra Orchestration](https://github.com/Jones51/kestraOrchestration)
+Parallel ingestion of two public datasets into PostgreSQL, joined and loaded into MongoDB.
 
-- 🧱 **[Automated Job Posting Pipeline](https://github.com/Jones51/dbt-duckdb-pipeline)** - dbt + DuckDB pipeline over ~692k job postings  
-  - Tested marts, rebuilt and republished by GitHub Actions on every push and every week  
-  - [dbt docs](https://jones51.github.io/dbt-duckdb-pipeline/)  
+```mermaid
+flowchart LR
+    A["orders.csv"] --> C[("PostgreSQL")]
+    B["products.csv"] --> C
+    C --> D["join"] --> E[("MongoDB")]
+```
 
-- 📈 **KPI Dashboard in Power BI** - Extraction via RPA (Python), data processing, and integration  
-  - Full ETL automation and interactive visualization  
+### [Multi-target ETL](https://github.com/Jones51/bigQuery_ETL)
+Python ETL from a REST API into PostgreSQL, MongoDB and Google BigQuery.
 
-- 🔄 **ERP Migration – Huawei Brazil** - Impact assessment on applications  
-  - Definition of migration strategy in collaboration with multidisciplinary teams  
+```mermaid
+flowchart LR
+    A["REST API"] --> B["Python + Pandas"]
+    B --> C[("PostgreSQL")]
+    B --> D[("MongoDB")]
+    B --> E[("BigQuery")]
+```
 
-- 🤖 **Process Automation (RPA)** - Python scripts for robotizing tax and financial tasks  
-  - 80% reduction in payment processing time  
+### [Oil & Gas Dashboard](https://github.com/Jones51/oilGasDashboard)
+Power BI dashboard over a wells dataset, with DAX data tests and a Power Automate notification flow.
 
----
+## Professional highlights
 
-## 🏆 Certifications  
+- 80% shorter payment release time and 50% lower resource allocation through automated validation tools
+- Technical coordination of 50+ projects across China, Brazil and Mexico
 
-- Google – **Advanced Data Analytics Specialization**
-- Microsoft – **AZ900 Azure Fundamentals**
-- IBM – **Python 101 for Data Science**
-  
----
+## Certifications
 
-## 📫 Contact  
+Microsoft Azure Fundamentals (AZ-900) · Google Advanced Data Analytics · IBM Python 101 for Data Science
 
-- ✉️ Email: **joaomarcosa51@gmail.com** - 🔗 LinkedIn: [linkedin.com/in/joao-marcos-antunes-dev](https://www.linkedin.com/in/joao-marcos-antunes-dev/)  
-- 📱 Phone: **+55 (15) 98156-7949**
+## Let's talk
 
----
+Open to Data Engineer, Data Analyst and Analytics Engineer roles (remote, hybrid or on-site).
 
-✨ Always open to collaborations and new challenges in **Data, Backend, and Automation**.
+📫 [LinkedIn](https://www.linkedin.com/in/joao-marcos-antunes-dev/) · [joaomarcosa51@gmail.com](mailto:joaomarcosa51@gmail.com)
