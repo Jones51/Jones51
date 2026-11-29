@@ -1,19 +1,20 @@
 # Hi, I'm João Marcos Antunes 👋
 
-**Data Engineer & Data Analyst** · SQL · Python · dbt · Power BI · BigQuery · Azure
+**Data Engineer & Data Analyst** · SQL · Python · dbt · Data Modeling · Power BI · BigQuery · Azure · Huawei Cloud
 
-I build ETL/ELT pipelines and turn their output into dashboards that support decisions. Computer Engineer with 6+ years of experience across energy, telecom, finance, tax and logistics. Based in Sorocaba, Brazil (UTC−3).
+I'm a Computer Engineer with 6+ years of experience in data engineering and analytics: data modeling in a cloud data lake, ETL/ELT pipelines and dashboards that support business decisions, across energy, telecom, finance, tax and logistics. Based in Sorocaba, Brazil (UTC−3).
 
 ## Main tools
 
 | Area | Tools |
 | --- | --- |
 | Languages | SQL, Python (Pandas, NumPy), DAX |
+| Data modeling | Medallion architecture, SQL views and CTEs, query optimization |
 | Transformation & quality | dbt, DuckDB, data tests |
 | Warehouses & databases | Google BigQuery, PostgreSQL, MongoDB |
 | Orchestration & CI/CD | Kestra, GitHub Actions |
 | BI | Power BI, Power Query |
-| Cloud | Azure (AZ-900) |
+| Cloud | Azure (AZ-900), Huawei Cloud, GaussDB |
 
 ## Featured projects
 
