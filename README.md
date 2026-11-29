@@ -77,6 +77,6 @@ Microsoft Azure Fundamentals (AZ-900) · Google Advanced Data Analytics · IBM P
 
 ## Let's talk
 
-Open to Data Engineer, Data Analyst and Analytics Engineer roles (remote, hybrid or on-site).
+Open to Data Engineer, Data Analyst and Analytics Engineer roles (remote, or hybrid in the Sorocaba region).
 
 📫 [LinkedIn](https://www.linkedin.com/in/joao-marcos-antunes-dev/) · [joaomarcosa51@gmail.com](mailto:joaomarcosa51@gmail.com)
