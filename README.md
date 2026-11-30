@@ -1,8 +1,8 @@
 # Hi, I'm João Marcos Antunes 👋
 
-**Data Engineer & Data Analyst** · SQL · Python · dbt · Data Modeling · Power BI · BigQuery · Azure · Huawei Cloud
+**Data Engineer & Data Analyst** · SQL · Python · Databricks · dbt · Data Modeling · Power BI · BigQuery · Azure · Huawei Cloud
 
-I'm a Computer Engineer with 6+ years of experience in data engineering and analytics: data modeling in a cloud data lake, ETL/ELT pipelines and dashboards that support business decisions, across energy, telecom, finance, tax and logistics. Based in Sorocaba, Brazil (UTC−3).
+I'm a Computer Engineer with 6+ years of experience in data engineering and analytics: data modeling in a cloud data lake, SAP data integration with a Databricks data lake, ETL/ELT pipelines and dashboards that support business decisions, across energy, telecom, finance, tax and logistics. Based in Sorocaba, Brazil (UTC−3).
 
 ## Main tools
 
@@ -10,8 +10,9 @@ I'm a Computer Engineer with 6+ years of experience in data engineering and anal
 | --- | --- |
 | Languages | SQL, Python (Pandas, NumPy), DAX |
 | Data modeling | Medallion architecture, SQL views and CTEs, query optimization |
-| Transformation & quality | dbt, DuckDB, data tests |
-| Warehouses & databases | Google BigQuery, PostgreSQL, MongoDB |
+| Transformation & quality | dbt (personal projects), DuckDB, data tests, automated data validation |
+| Warehouses & databases | Google BigQuery, Databricks (SQL), PostgreSQL, MongoDB |
+| Integrations | SAP data extraction, ODBC, REST APIs, VTEX, Pipedrive |
 | Orchestration & CI/CD | Kestra, GitHub Actions |
 | BI | Power BI, Power Query |
 | Cloud | Azure (AZ-900), Huawei Cloud, GaussDB |
@@ -68,6 +69,11 @@ Power BI dashboard over a wells dataset, with DAX data tests and a Power Automat
 
 ## Professional highlights
 
+- Replaced a weekly manual SAP CSV extraction (about 4 hours) with a direct ODBC connection to a Databricks data lake, writing the SQL queries; the run became automated and takes under 1 hour (energy client)
+- Migrated and optimized 17 scripts, consolidating them into about 9
+- Set up Kestra and developed the Python pipelines running in production, with daily execution checks and failure debugging
+- Built BigQuery loads with staging tables, MERGE, key-based deduplication and SHA-256 change history
+- Integrated VTEX, PostgreSQL and Pipedrive with upserts, batch processing, retries and a circuit breaker
 - 80% shorter payment release time and 50% lower resource allocation through automated validation tools
 - Technical coordination of 50+ projects across China, Brazil and Mexico
 
