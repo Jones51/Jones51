@@ -23,46 +23,36 @@ I'm a Computer Engineer with 6+ years of experience in data engineering and anal
 Selic, inflation (IPCA) and USD/BRL from official APIs: incremental load, weekly reconciliation, tests and CI.
 [Live dashboard](https://jones51.github.io/indicadores-br/dashboard/) · [dbt docs](https://jones51.github.io/indicadores-br/)
 
-```mermaid
-flowchart LR
-    A["Central Bank + IBGE APIs"] --> B["Python ingestion"]
-    B --> C[("DuckDB")]
-    C --> D["dbt models + tests"]
-    D --> E["Dashboard + docs"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/indicadores-br-dark.png">
+  <img alt="Architecture: Central Bank and IBGE APIs, Python ingestion, DuckDB raw layer, dbt staging and marts on GitHub Actions, published as a warehouse, dashboard and docs. IBGE series stop at staging." src="diagrams/indicadores-br.png" width="100%">
+</picture>
 
 ### [Job Postings Pipeline](https://github.com/Jones51/dbt-duckdb-pipeline)
 dbt + DuckDB marts over ~692k job postings, rebuilt by GitHub Actions on every push and every week.
 Built following Luke Barousse's [dbt course](https://www.youtube.com/watch?v=1Bf049kXV2g).
 [dbt docs](https://jones51.github.io/dbt-duckdb-pipeline/)
 
-```mermaid
-flowchart LR
-    A[("Parquet files")] --> B["dbt staging"]
-    B --> C["dbt marts + tests"]
-    C --> D[("Published DuckDB")]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/job-postings-dark.png">
+  <img alt="Architecture: job posting Parquet files, Python download, dbt staging view and three tested marts on GitHub Actions, published as a DuckDB warehouse." src="diagrams/job-postings.png" width="100%">
+</picture>
 
 ### [Kestra Orchestration](https://github.com/Jones51/kestraOrchestration)
 Parallel ingestion of two public datasets into PostgreSQL, joined and loaded into MongoDB.
 
-```mermaid
-flowchart LR
-    A["orders.csv"] --> C[("PostgreSQL")]
-    B["products.csv"] --> C
-    C --> D["join"] --> E[("MongoDB")]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/kestra-dark.png">
+  <img alt="Flow: a PostgreSQL trigger starts Kestra, orders and products load into PostgreSQL in parallel, are joined with SQL and loaded into MongoDB." src="diagrams/kestra.png" width="100%">
+</picture>
 
 ### [Multi-target ETL](https://github.com/Jones51/bigQuery_ETL)
 Python ETL from a REST API into PostgreSQL, MongoDB and Google BigQuery.
 
-```mermaid
-flowchart LR
-    A["REST API"] --> B["Python + Pandas"]
-    B --> C[("PostgreSQL")]
-    B --> D[("MongoDB")]
-    B --> E[("BigQuery")]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/multi-target-etl-dark.png">
+  <img alt="Architecture: a public REST API, Python extraction with retries and Pandas transformation, appended to PostgreSQL, MongoDB and BigQuery." src="diagrams/multi-target-etl.png" width="100%">
+</picture>
 
 ### [Oil & Gas Dashboard](https://github.com/Jones51/oilGasDashboard)
 Power BI dashboard over a wells dataset, with DAX data tests and a Power Automate notification flow.
