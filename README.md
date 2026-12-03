@@ -67,6 +67,8 @@ Python ETL from a REST API into PostgreSQL, MongoDB and Google BigQuery.
 ### [Oil & Gas Dashboard](https://github.com/Jones51/oilGasDashboard)
 Power BI dashboard over a wells dataset, with DAX data tests and a Power Automate notification flow.
 
+<img alt="Power BI dashboard of oil and gas wells in Brazil: wells per month and year, totals onshore and offshore, and wells by basin" src="images/oil-gas-dashboard.png" width="100%">
+
 ## Professional highlights
 
 - Replaced a weekly manual SAP CSV extraction (about 4 hours) with a direct ODBC connection to a Databricks data lake, writing the SQL queries; the run became automated and takes under 1 hour (energy client)
