@@ -28,7 +28,17 @@ Selic, inflation (IPCA) and USD/BRL from official APIs: incremental load, weekly
   <img alt="Architecture: Central Bank and IBGE APIs, Python ingestion, DuckDB raw layer, dbt staging and marts on GitHub Actions, published as a warehouse, dashboard and docs. IBGE series stop at staging." src="diagrams/indicadores-br.png" width="100%">
 </picture>
 
-### [Job Postings Pipeline](https://github.com/Jones51/dbt-duckdb-pipeline)
+### [Job Postings Pipeline v2 · Databricks](https://github.com/Jones51/dbt-databricks-pipeline)
+dbt on Databricks: a tested star schema over 491k jobs, SCD2 snapshots, incremental loads and a weekly scheduled job.
+Evolution of [v1](https://github.com/Jones51/dbt-duckdb-pipeline), built following Luke Barousse's [dbt course](https://www.youtube.com/watch?v=1Bf049kXV2g).
+[dbt docs](https://jones51.github.io/dbt-databricks-pipeline/)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/job-postings-v2-dark.png">
+  <img alt="Architecture: a weekly Databricks Job loads job posting Parquet files into raw tables; dbt builds staging views, intermediate counts, a star schema and SCD2 snapshots." src="diagrams/job-postings-v2.png" width="100%">
+</picture>
+
+### [Job Postings Pipeline v1 · DuckDB](https://github.com/Jones51/dbt-duckdb-pipeline)
 dbt + DuckDB marts over ~692k job postings, rebuilt by GitHub Actions on every push and every week.
 Built following Luke Barousse's [dbt course](https://www.youtube.com/watch?v=1Bf049kXV2g).
 [dbt docs](https://jones51.github.io/dbt-duckdb-pipeline/)
