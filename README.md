@@ -2,12 +2,7 @@
 
 **Data Engineer & Data Analyst** · SQL · Python · Databricks · dbt · Data Modeling · Power BI · BigQuery · Azure · AI Agents & MCP
 
-<img alt="SQL" src="https://img.shields.io/badge/SQL-30363d?style=flat-square">
-<img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=flat-square">
-<img alt="Databricks" src="https://img.shields.io/badge/Databricks-30363d?style=flat-square">
-<img alt="dbt" src="https://img.shields.io/badge/dbt-30363d?style=flat-square">
-<img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-30363d?style=flat-square">
-<img alt="AI Agents &amp; MCP" src="https://img.shields.io/badge/AI%20Agents%20%26%20MCP-1f6feb?style=flat-square">
+<p><img alt="SQL" src="https://img.shields.io/badge/SQL-30363d?style=flat-square"> <img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=flat-square"> <img alt="Databricks" src="https://img.shields.io/badge/Databricks-30363d?style=flat-square"> <img alt="dbt" src="https://img.shields.io/badge/dbt-30363d?style=flat-square"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-30363d?style=flat-square"> <img alt="AI Agents &amp; MCP" src="https://img.shields.io/badge/AI%20Agents%20%26%20MCP-1f6feb?style=flat-square"></p>
 
 I'm a Computer Engineer with 6+ years of experience in data engineering and analytics: data modeling in a cloud data lake, SAP data integration with a Databricks data lake, ETL/ELT pipelines and dashboards that support business decisions, across energy, telecom, finance, tax and logistics. Based in Sorocaba, Brazil (UTC−3).
 
