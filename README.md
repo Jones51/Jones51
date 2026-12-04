@@ -1,6 +1,13 @@
 # Hi, I'm João Marcos Antunes 👋
 
-**Data Engineer & Data Analyst** · SQL · Python · Databricks · dbt · Data Modeling · Power BI · BigQuery · Azure · Huawei Cloud
+**Data Engineer & Data Analyst** · SQL · Python · Databricks · dbt · Data Modeling · Power BI · BigQuery · Azure · AI Agents & MCP
+
+<img alt="SQL" src="https://img.shields.io/badge/SQL-30363d?style=flat-square">
+<img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=flat-square">
+<img alt="Databricks" src="https://img.shields.io/badge/Databricks-30363d?style=flat-square">
+<img alt="dbt" src="https://img.shields.io/badge/dbt-30363d?style=flat-square">
+<img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-30363d?style=flat-square">
+<img alt="AI Agents &amp; MCP" src="https://img.shields.io/badge/AI%20Agents%20%26%20MCP-1f6feb?style=flat-square">
 
 I'm a Computer Engineer with 6+ years of experience in data engineering and analytics: data modeling in a cloud data lake, SAP data integration with a Databricks data lake, ETL/ELT pipelines and dashboards that support business decisions, across energy, telecom, finance, tax and logistics. Based in Sorocaba, Brazil (UTC−3).
 
@@ -15,6 +22,7 @@ I'm a Computer Engineer with 6+ years of experience in data engineering and anal
 | Integrations | SAP data extraction, ODBC, REST APIs, VTEX, Pipedrive |
 | Orchestration & CI/CD | Kestra, GitHub Actions, Databricks Jobs (personal projects) |
 | BI | Power BI, Power Query |
+| AI-assisted development | Parallel AI agents (git worktrees), MCP server |
 | Cloud | Azure (AZ-900), Huawei Cloud, GaussDB |
 
 ## Featured projects
@@ -36,6 +44,16 @@ Evolution of [v1](https://github.com/Jones51/dbt-duckdb-pipeline), built followi
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="diagrams/job-postings-v2-dark.png">
   <img alt="Architecture: a weekly Databricks Job loads job posting Parquet files into raw tables; dbt builds staging views, intermediate counts, a star schema and SCD2 snapshots." src="diagrams/job-postings-v2.png" width="100%">
+</picture>
+
+### [Task Control · AI Agents & MCP](https://github.com/Jones51/task_control)
+Team task tracking on Postgres with row level security and a read-only MCP server for Claude.
+Built by an orchestrator and 14 AI agents working in parallel, with review before every merge. 215 unit tests and 36 database tests.
+[Live demo](https://task-control-rust.vercel.app) (Google sign-in, read-only, fictitious data)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/task-control-dark.png">
+  <img alt="Architecture: the browser signs in with Google through Supabase Auth and uses a Next.js app backed by Postgres with row level security; Claude clients call read-only MCP tools with personal access tokens; insights come from a rules engine with optional Gemini and Claude Haiku." src="diagrams/task-control.png" width="100%">
 </picture>
 
 ### [Job Postings Pipeline v1 · DuckDB](https://github.com/Jones51/dbt-duckdb-pipeline)
