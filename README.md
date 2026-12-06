@@ -11,12 +11,12 @@ I'm a Computer Engineer with 6+ years of experience in data engineering and anal
 | Area | Tools |
 | --- | --- |
 | Languages | SQL, Python (Pandas, NumPy), DAX |
-| Data modeling | Medallion architecture, SQL views and CTEs, query optimization, star schema and SCD Type 2 (personal projects) |
-| Transformation & quality | dbt (personal projects), DuckDB, data tests, automated data validation |
+| Data modeling | Medallion architecture, SQL views and CTEs, query optimization, star schema and SCD Type 2 |
+| Transformation & quality | dbt, DuckDB, data tests, automated data validation |
 | Warehouses & databases | Google BigQuery, Databricks (SQL), PostgreSQL, MongoDB |
 | Integrations | SAP data extraction, ODBC, REST APIs, VTEX, Pipedrive |
-| Orchestration & CI/CD | Kestra, GitHub Actions, Databricks Jobs (personal projects) |
-| Distributed processing & AWS | PySpark, AWS S3, Glue, Athena, Apache Airflow (personal projects) |
+| Orchestration & CI/CD | Kestra, GitHub Actions, Databricks Jobs |
+| Distributed processing & AWS | PySpark, AWS S3, Glue, Athena, Apache Airflow |
 | BI | Power BI, Power Query |
 | AI-assisted development | Parallel AI agents (git worktrees), MCP server |
 | Cloud | Azure (AZ-900), Huawei Cloud, GaussDB |
