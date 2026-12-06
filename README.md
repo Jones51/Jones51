@@ -15,11 +15,11 @@ I'm a Computer Engineer with 6+ years of experience in data engineering and anal
 | Transformation & quality | dbt, DuckDB, data tests, automated data validation |
 | Warehouses & databases | Google BigQuery, Databricks (SQL), PostgreSQL, MongoDB |
 | Integrations | SAP data extraction, ODBC, REST APIs, VTEX, Pipedrive |
-| Orchestration & CI/CD | Kestra, GitHub Actions, Databricks Jobs |
-| Distributed processing & AWS | PySpark, AWS S3, Glue, Athena, Apache Airflow |
+| Orchestration & CI/CD | Apache Airflow, Kestra, GitHub Actions, Databricks Jobs |
+| Distributed processing | PySpark (Apache Spark) |
 | BI | Power BI, Power Query |
 | AI-assisted development | Parallel AI agents (git worktrees), MCP server |
-| Cloud | Azure (AZ-900), Huawei Cloud, GaussDB |
+| Cloud | AWS (S3, Glue, Athena), Google Cloud (BigQuery), Azure (AZ-900), Huawei Cloud, GaussDB |
 
 ## Featured projects
 
