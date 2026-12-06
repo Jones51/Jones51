@@ -32,9 +32,10 @@ Selic, inflation (IPCA) and USD/BRL from official APIs: incremental load, weekly
   <img alt="Architecture: Central Bank and IBGE APIs, Python ingestion, DuckDB raw layer, dbt staging and marts on GitHub Actions, published as a warehouse, dashboard and docs. IBGE series stop at staging." src="diagrams/indicadores-br.png" width="100%">
 </picture>
 
-### [Job Postings Pipeline v2 · Databricks](https://github.com/Jones51/dbt-databricks-pipeline)
+### [Job Postings Pipeline · Databricks](https://github.com/Jones51/dbt-databricks-pipeline)
 dbt on Databricks: a tested star schema over 491k jobs, SCD2 snapshots, incremental loads and a weekly scheduled job.
-Evolution of [v1](https://github.com/Jones51/dbt-duckdb-pipeline), built following Luke Barousse's [dbt course](https://www.youtube.com/watch?v=1Bf049kXV2g).
+Evolution of a [DuckDB version](https://github.com/Jones51/dbt-duckdb-pipeline) rebuilt by GitHub Actions on every push and every week.
+Built following Luke Barousse's [dbt course](https://www.youtube.com/watch?v=1Bf049kXV2g).
 [dbt docs](https://jones51.github.io/dbt-databricks-pipeline/)
 
 <picture>
@@ -58,16 +59,6 @@ Built by an orchestrator and 14 AI agents working in parallel, with review befor
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="diagrams/task-control-dark.png">
   <img alt="Architecture: the browser signs in with Google through Supabase Auth and uses a Next.js app backed by Postgres with row level security; Claude clients call read-only MCP tools with personal access tokens; insights come from a rules engine with optional Gemini and Claude Haiku." src="diagrams/task-control.png" width="100%">
-</picture>
-
-### [Job Postings Pipeline v1 · DuckDB](https://github.com/Jones51/dbt-duckdb-pipeline)
-dbt + DuckDB marts over ~692k job postings, rebuilt by GitHub Actions on every push and every week.
-Built following Luke Barousse's [dbt course](https://www.youtube.com/watch?v=1Bf049kXV2g).
-[dbt docs](https://jones51.github.io/dbt-duckdb-pipeline/)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="diagrams/job-postings-dark.png">
-  <img alt="Architecture: job posting Parquet files, Python download, dbt staging view and three tested marts on GitHub Actions, published as a DuckDB warehouse." src="diagrams/job-postings.png" width="100%">
 </picture>
 
 ### [Kestra Orchestration](https://github.com/Jones51/kestraOrchestration)
