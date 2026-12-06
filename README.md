@@ -1,8 +1,8 @@
 # Hi, I'm João Marcos Antunes 👋
 
-**Data Engineer & Data Analyst** · SQL · Python · Databricks · dbt · Data Modeling · Power BI · BigQuery · Azure · AI Agents & MCP
+**Data Engineer & Data Analyst** · SQL · Python · Databricks · dbt · PySpark · AWS · Airflow · Power BI · BigQuery · Azure · AI Agents & MCP
 
-<p><img alt="SQL" src="https://img.shields.io/badge/SQL-30363d?style=flat-square"> <img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=flat-square"> <img alt="Databricks" src="https://img.shields.io/badge/Databricks-30363d?style=flat-square"> <img alt="dbt" src="https://img.shields.io/badge/dbt-30363d?style=flat-square"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-30363d?style=flat-square"> <img alt="AI Agents &amp; MCP" src="https://img.shields.io/badge/AI%20Agents%20%26%20MCP-1f6feb?style=flat-square"></p>
+<p><img alt="SQL" src="https://img.shields.io/badge/SQL-30363d?style=flat-square"> <img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=flat-square"> <img alt="Databricks" src="https://img.shields.io/badge/Databricks-30363d?style=flat-square"> <img alt="dbt" src="https://img.shields.io/badge/dbt-30363d?style=flat-square"> <img alt="PySpark" src="https://img.shields.io/badge/PySpark-30363d?style=flat-square"> <img alt="AWS" src="https://img.shields.io/badge/AWS-30363d?style=flat-square"> <img alt="Airflow" src="https://img.shields.io/badge/Airflow-30363d?style=flat-square"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-30363d?style=flat-square"> <img alt="AI Agents &amp; MCP" src="https://img.shields.io/badge/AI%20Agents%20%26%20MCP-1f6feb?style=flat-square"></p>
 
 I'm a Computer Engineer with 6+ years of experience in data engineering and analytics: data modeling in a cloud data lake, SAP data integration with a Databricks data lake, ETL/ELT pipelines and dashboards that support business decisions, across energy, telecom, finance, tax and logistics. Based in Sorocaba, Brazil (UTC−3).
 
@@ -16,6 +16,7 @@ I'm a Computer Engineer with 6+ years of experience in data engineering and anal
 | Warehouses & databases | Google BigQuery, Databricks (SQL), PostgreSQL, MongoDB |
 | Integrations | SAP data extraction, ODBC, REST APIs, VTEX, Pipedrive |
 | Orchestration & CI/CD | Kestra, GitHub Actions, Databricks Jobs (personal projects) |
+| Distributed processing & AWS | PySpark, AWS S3, Glue, Athena, Apache Airflow (personal projects) |
 | BI | Power BI, Power Query |
 | AI-assisted development | Parallel AI agents (git worktrees), MCP server |
 | Cloud | Azure (AZ-900), Huawei Cloud, GaussDB |
@@ -39,6 +40,14 @@ Evolution of [v1](https://github.com/Jones51/dbt-duckdb-pipeline), built followi
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="diagrams/job-postings-v2-dark.png">
   <img alt="Architecture: a weekly Databricks Job loads job posting Parquet files into raw tables; dbt builds staging views, intermediate counts, a star schema and SCD2 snapshots." src="diagrams/job-postings-v2.png" width="100%">
+</picture>
+
+### [Inside Airbnb Data Pipelines · Spark, AWS & Airflow](https://github.com/Jones51/data-pipelines-spark-aws-airflow)
+PySpark processing, an AWS data lake with S3, Glue and Athena, and Airflow 3 DAGs with CI.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/airbnb-dark.png">
+  <img alt="Two independent flows: an AWS data lake with S3, Glue and Athena, and a local Airflow 3 pipeline that joins Postgres bookings with listings in Spark." src="diagrams/airbnb.png" width="100%">
 </picture>
 
 ### [Task Control · AI Agents & MCP](https://github.com/Jones51/task_control)
