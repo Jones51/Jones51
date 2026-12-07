@@ -16,7 +16,7 @@ I'm a Computer Engineer with 6+ years of experience in data engineering and anal
 | Warehouses & databases | Google BigQuery, Databricks (SQL), PostgreSQL, MongoDB |
 | Integrations | SAP data extraction, ODBC, REST APIs, VTEX, Pipedrive |
 | Orchestration & CI/CD | Apache Airflow, Kestra, GitHub Actions, Databricks Jobs |
-| Distributed processing | PySpark (Apache Spark) |
+| Distributed processing | PySpark (Apache Spark), Delta Lake |
 | BI | Power BI, Power Query |
 | AI-assisted development | Parallel AI agents (git worktrees), MCP server |
 | Cloud | AWS (S3, Glue, Athena), Google Cloud (BigQuery), Azure (AZ-900), Huawei Cloud, GaussDB |
@@ -43,8 +43,10 @@ Built following Luke Barousse's [dbt course](https://www.youtube.com/watch?v=1Bf
   <img alt="Architecture: a weekly Databricks Job loads job posting Parquet files into raw tables; dbt builds staging views, intermediate counts, a star schema and SCD2 snapshots." src="diagrams/job-postings-v2.png" width="100%">
 </picture>
 
-### [Inside Airbnb Data Pipelines · Spark, AWS & Airflow](https://github.com/Jones51/data-pipelines-spark-aws-airflow)
-PySpark processing, an AWS data lake with S3, Glue and Athena, and Airflow 3 DAGs with CI.
+### Inside Airbnb · Spark, AWS, Airflow & Delta Lake
+[Data pipelines](https://github.com/Jones51/data-pipelines-spark-aws-airflow): PySpark processing, an AWS data lake with S3, Glue and Athena, and Airflow 3 DAGs with CI.
+
+[Incremental loads on Databricks](https://github.com/Jones51/databricks-delta-airbnb): Delta Lake `MERGE` over two London snapshots (102,942 listings), safe to rerun, with local Spark tests and CI.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="diagrams/airbnb-dark.png">
