@@ -1,15 +1,16 @@
 # Hi, I'm João Marcos Antunes 👋
 
-**Data Engineer & Data Analyst** · SQL · Python · Databricks · dbt · PySpark · AWS · Airflow · Power BI · BigQuery · Azure · AI Agents & MCP
+**Data Analyst & Engineer** · SQL · Power BI (DAX) · Python · Dashboards & KPIs · Data Quality · Databricks · dbt · AWS
 
-<p><img alt="SQL" src="https://img.shields.io/badge/SQL-30363d?style=flat-square"> <img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=flat-square"> <img alt="Databricks" src="https://img.shields.io/badge/Databricks-30363d?style=flat-square"> <img alt="dbt" src="https://img.shields.io/badge/dbt-30363d?style=flat-square"> <img alt="PySpark" src="https://img.shields.io/badge/PySpark-30363d?style=flat-square"> <img alt="AWS" src="https://img.shields.io/badge/AWS-30363d?style=flat-square"> <img alt="Airflow" src="https://img.shields.io/badge/Airflow-30363d?style=flat-square"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-30363d?style=flat-square"> <img alt="AI Agents &amp; MCP" src="https://img.shields.io/badge/AI%20Agents%20%26%20MCP-1f6feb?style=flat-square"></p>
+<p><img alt="SQL" src="https://img.shields.io/badge/SQL-30363d?style=flat-square"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-30363d?style=flat-square"> <img alt="DAX" src="https://img.shields.io/badge/DAX-30363d?style=flat-square"> <img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=flat-square"> <img alt="Excel" src="https://img.shields.io/badge/Excel-30363d?style=flat-square"> <img alt="Databricks" src="https://img.shields.io/badge/Databricks-30363d?style=flat-square"> <img alt="dbt" src="https://img.shields.io/badge/dbt-30363d?style=flat-square"> <img alt="PySpark" src="https://img.shields.io/badge/PySpark-30363d?style=flat-square"> <img alt="AWS" src="https://img.shields.io/badge/AWS-30363d?style=flat-square"> <img alt="Airflow" src="https://img.shields.io/badge/Airflow-30363d?style=flat-square"></p>
 
-I'm a Computer Engineer with 6+ years of experience in data engineering and analytics: data modeling in a cloud data lake, SAP data integration with a Databricks data lake, ETL/ELT pipelines and dashboards that support business decisions, across energy, telecom, finance, tax and logistics. Based in Sorocaba, Brazil (UTC−3).
+I'm a data analyst and data engineer with a Computer Engineering degree and 6+ years of experience across analytics, BI and data engineering in energy, telecom, finance, tax and logistics. I turn data into KPIs and dashboards that support business decisions, using SQL, Power BI (DAX, Power Query), Python and advanced Excel, with automated data-quality checks, and I build the data models and pipelines behind them. Based in Sorocaba, Brazil (UTC−3).
 
 ## Main tools
 
 | Area | Tools |
 | --- | --- |
+| Analysis & BI | Dashboards and KPIs, Power BI, Power Query, advanced Excel, Tableau |
 | Languages | SQL, Python (Pandas, NumPy), DAX |
 | Data modeling | Medallion architecture, SQL views and CTEs, query optimization, star schema and SCD Type 2 |
 | Transformation & quality | dbt, DuckDB, data tests, automated data validation |
@@ -17,11 +18,20 @@ I'm a Computer Engineer with 6+ years of experience in data engineering and anal
 | Integrations | SAP data extraction, ODBC, REST APIs, VTEX, Pipedrive |
 | Orchestration & CI/CD | Apache Airflow, Kestra, GitHub Actions, Databricks Jobs |
 | Distributed processing | PySpark (Apache Spark), Delta Lake |
-| BI | Power BI, Power Query |
-| AI-assisted development | Parallel AI agents (git worktrees), MCP server |
 | Cloud | AWS (S3, Glue, Athena), Google Cloud (BigQuery), Azure (AZ-900), Huawei Cloud, GaussDB |
+| AI-assisted development | Parallel AI agents (git worktrees), MCP server |
 
 ## Featured projects
+
+### [Oil & Gas Dashboard](https://github.com/Jones51/oilGasDashboard)
+Where are oil and gas wells in Brazil concentrated? A Power BI dashboard over 29.8k wells, with data preparation in Python and Power Query, DAX data tests and a Power Automate notification flow.
+
+<img alt="Power BI dashboard of oil and gas wells in Brazil: wells per month and year, totals onshore and offshore, and wells by basin" src="images/oil-gas-dashboard.png" width="100%">
+
+### [Sales Dashboard · Business KPIs](https://github.com/Jones51/claude-data-dashboard)
+Revenue, profit, margin and losses by channel and category against the previous year, for a fictitious online pet store. Google Sheets, JavaScript and D3.js, built with AI assistance (Claude).
+
+<img alt="Sales dashboard with revenue, profit, margin, delivered orders, average ticket and a month by month comparison" src="images/sales-dashboard.png" width="100%">
 
 ### [Brazil Economic Indicators Pipeline](https://github.com/Jones51/indicadores-br)
 Selic, inflation (IPCA) and USD/BRL from official APIs: incremental load, weekly reconciliation, tests and CI.
@@ -79,20 +89,17 @@ Python ETL from a REST API into PostgreSQL, MongoDB and Google BigQuery.
   <img alt="Architecture: a public REST API, Python extraction with retries and Pandas transformation, appended to PostgreSQL, MongoDB and BigQuery." src="diagrams/multi-target-etl.png" width="100%">
 </picture>
 
-### [Oil & Gas Dashboard](https://github.com/Jones51/oilGasDashboard)
-Power BI dashboard over a wells dataset, with DAX data tests and a Power Automate notification flow.
-
-<img alt="Power BI dashboard of oil and gas wells in Brazil: wells per month and year, totals onshore and offshore, and wells by basin" src="images/oil-gas-dashboard.png" width="100%">
-
 ## Professional highlights
 
+- Payment release from 5 days to under 1, with automated validation of invoices and tax books
+- Monthly automated tax compliance check of active customer records against Brazil's Federal Revenue registry, with mismatches on a dashboard
+- Power BI dashboards with Power Query and DAX measures tracking strategic KPIs, on star schema models
 - Replaced a weekly manual SAP CSV extraction (about 4 hours) with a direct ODBC connection to a Databricks data lake, writing the SQL queries; the run became automated and takes under 1 hour (energy client)
 - Migrated and optimized 17 scripts, consolidating them into about 9
-- Set up Kestra and developed the Python pipelines running in production, with daily execution checks and failure debugging
+- Technical coordination of 50+ projects across China, Brazil and Mexico
 - Built BigQuery loads with staging tables, MERGE, key-based deduplication and SHA-256 change history
 - Integrated VTEX, PostgreSQL and Pipedrive with upserts, batch processing, retries and a circuit breaker
-- 80% shorter payment release time and 50% lower resource allocation through automated validation tools
-- Technical coordination of 50+ projects across China, Brazil and Mexico
+- Set up Kestra and developed the Python pipelines running in production, with daily execution checks and failure debugging
 
 ## Certifications
 
@@ -100,6 +107,6 @@ Microsoft Azure Fundamentals (AZ-900) · Google Advanced Data Analytics · IBM P
 
 ## Let's talk
 
-Open to Data Engineer, Data Analyst and Analytics Engineer roles (remote, or hybrid in the Sorocaba region).
+Open to Data Analyst and Data Engineer roles (remote, or hybrid in the Sorocaba region).
 
 📫 [LinkedIn](https://www.linkedin.com/in/joao-marcos-antunes-dev/) · [joaomarcosa51@gmail.com](mailto:joaomarcosa51@gmail.com)
