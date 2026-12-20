@@ -10,7 +10,7 @@ I'm a data analyst and data engineer with a Computer Engineering degree and 6+ y
 
 | Area | Tools |
 | --- | --- |
-| Analysis & BI | Dashboards and KPIs, Power BI, Power Query, advanced Excel, Tableau |
+| Analysis & BI | Dashboards and KPIs, Power BI, Power Query, Microsoft Fabric (Lakehouse, Direct Lake), advanced Excel, Tableau |
 | Languages | SQL, Python (Pandas, NumPy), DAX |
 | Data modeling | Medallion architecture, SQL views and CTEs, query optimization, star schema and SCD Type 2 |
 | Transformation & quality | dbt, DuckDB, data tests, automated data validation |
@@ -22,6 +22,11 @@ I'm a data analyst and data engineer with a Computer Engineering degree and 6+ y
 | AI-assisted development | Parallel AI agents (git worktrees), MCP server |
 
 ## Featured projects
+
+### [Brazilian Holidays and Business Days · Microsoft Fabric](https://github.com/Jones51/fabric-holidays-brazil)
+How many business days does Brazil lose to national holidays each year? A Fabric Lakehouse, PySpark notebooks with data validation, a Direct Lake semantic model with DAX measures and a Power BI report versioned as code (PBIP). Since 2024 there are 10 national holidays a year, but only 6 to 9 fall on a weekday.
+
+<img alt="Power BI report of Brazilian national holidays: cards with holidays and business days for the selected year, holidays by year split into weekday and weekend, holidays by month and the list of holidays" src="images/fabric-holidays-dashboard.png" width="100%">
 
 ### [Oil & Gas Dashboard](https://github.com/Jones51/oilGasDashboard)
 Where are oil and gas wells in Brazil concentrated? A Power BI dashboard over 29.8k wells, with data preparation in Python and Power Query, DAX data tests and a Power Automate notification flow.
