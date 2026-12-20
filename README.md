@@ -1,8 +1,8 @@
 # Hi, I'm João Marcos Antunes 👋
 
-**Data Analyst & Engineer** · SQL · Power BI (DAX) · Python · Dashboards & KPIs · Data Quality · Databricks · dbt · AWS
+**Data Analyst & Engineer** · SQL · Power BI (DAX) · Python · Dashboards & KPIs · Data Quality · Databricks · dbt · AWS · Azure
 
-<p><img alt="SQL" src="https://img.shields.io/badge/SQL-30363d?style=flat-square"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-30363d?style=flat-square"> <img alt="DAX" src="https://img.shields.io/badge/DAX-30363d?style=flat-square"> <img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=flat-square"> <img alt="Excel" src="https://img.shields.io/badge/Excel-30363d?style=flat-square"> <img alt="Databricks" src="https://img.shields.io/badge/Databricks-30363d?style=flat-square"> <img alt="dbt" src="https://img.shields.io/badge/dbt-30363d?style=flat-square"> <img alt="PySpark" src="https://img.shields.io/badge/PySpark-30363d?style=flat-square"> <img alt="AWS" src="https://img.shields.io/badge/AWS-30363d?style=flat-square"> <img alt="Airflow" src="https://img.shields.io/badge/Airflow-30363d?style=flat-square"></p>
+<p><img alt="SQL" src="https://img.shields.io/badge/SQL-30363d?style=flat-square"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-30363d?style=flat-square"> <img alt="DAX" src="https://img.shields.io/badge/DAX-30363d?style=flat-square"> <img alt="Python" src="https://img.shields.io/badge/Python-30363d?style=flat-square"> <img alt="Excel" src="https://img.shields.io/badge/Excel-30363d?style=flat-square"> <img alt="Databricks" src="https://img.shields.io/badge/Databricks-30363d?style=flat-square"> <img alt="dbt" src="https://img.shields.io/badge/dbt-30363d?style=flat-square"> <img alt="PySpark" src="https://img.shields.io/badge/PySpark-30363d?style=flat-square"> <img alt="AWS" src="https://img.shields.io/badge/AWS-30363d?style=flat-square"> <img alt="Airflow" src="https://img.shields.io/badge/Airflow-30363d?style=flat-square"> <img alt="Azure" src="https://img.shields.io/badge/Azure-30363d?style=flat-square"> <img alt="Microsoft Fabric" src="https://img.shields.io/badge/Microsoft%20Fabric-30363d?style=flat-square"> <img alt="Kestra" src="https://img.shields.io/badge/Kestra-30363d?style=flat-square"></p>
 
 I'm a data analyst and data engineer with a Computer Engineering degree and 6+ years of experience across analytics, BI and data engineering in energy, telecom, finance, tax and logistics. I turn data into KPIs and dashboards that support business decisions, using SQL, Power BI (DAX, Power Query), Python and advanced Excel, with automated data-quality checks, and I build the data models and pipelines behind them. Based in Sorocaba, Brazil (UTC−3).
 
@@ -18,7 +18,7 @@ I'm a data analyst and data engineer with a Computer Engineering degree and 6+ y
 | Integrations | SAP data extraction, ODBC, REST APIs, VTEX, Pipedrive |
 | Orchestration & CI/CD | Apache Airflow, Kestra, GitHub Actions, Databricks Jobs |
 | Distributed processing | PySpark (Apache Spark), Delta Lake |
-| Cloud | AWS (S3, Glue, Athena), Google Cloud (BigQuery), Azure (AZ-900), Huawei Cloud, GaussDB |
+| Cloud | AWS (S3, Glue, Athena), Azure (Data Factory, Data Lake Gen2, SQL Database, Key Vault; AZ-900), Google Cloud (BigQuery), Huawei Cloud, GaussDB |
 | AI-assisted development | Parallel AI agents (git worktrees), MCP server |
 
 ## Featured projects
