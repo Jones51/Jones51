@@ -10,7 +10,7 @@ I'm a data analyst and data engineer with a Computer Engineering degree and 6+ y
 
 | Area | Tools |
 | --- | --- |
-| Analysis & BI | Dashboards and KPIs, Power BI, Power Query, Microsoft Fabric (Lakehouse, Direct Lake), advanced Excel, Tableau |
+| Analysis & BI | Dashboards and KPIs, Power BI, Power BI Service (workspaces, static and dynamic row-level security, Entra security groups), Power Query, calculation groups, PBIP and TMDL, DAX Studio and Performance Analyzer, Microsoft Fabric (Lakehouse, Direct Lake), advanced Excel, Tableau |
 | Languages | SQL, Python (Pandas, NumPy), DAX |
 | Data modeling | Medallion architecture, SQL views and CTEs, query optimization, star schema and SCD Type 2 |
 | Transformation & quality | dbt, DuckDB, data tests, automated data validation |
@@ -22,6 +22,11 @@ I'm a data analyst and data engineer with a Computer Engineering degree and 6+ y
 | AI-assisted development | Parallel AI agents (git worktrees), MCP server |
 
 ## Featured projects
+
+### [Olist on Azure · Power BI with Row-Level Security](https://github.com/Jones51/olist-azure-powerbi)
+How did revenue, delivery time and customer satisfaction evolve at Olist between 2016 and 2018? An Azure pipeline (Data Factory, Data Lake Gen2, Azure SQL, Key Vault) feeds a star-schema model and a three-page Power BI report, with static and dynamic row-level security tested in Power BI Desktop and in the Power BI Service.
+
+<img alt="Power BI Executive Overview page of the Olist report: revenue, orders, average order value, late delivery rate and review score, revenue by month and by region" src="images/olist-executive-overview.png" width="100%">
 
 ### [Brazilian Holidays and Business Days · Microsoft Fabric](https://github.com/Jones51/fabric-holidays-brazil)
 How many business days does Brazil lose to national holidays each year? A Fabric Lakehouse, PySpark notebooks with data validation, a Direct Lake semantic model with DAX measures and a Power BI report versioned as code (PBIP). Since 2024 there are 10 national holidays a year, but only 6 to 9 fall on a weekday.
@@ -98,7 +103,7 @@ Python ETL from a REST API into PostgreSQL, MongoDB and Google BigQuery.
 
 - Payment release from 5 days to under 1, with automated validation of invoices and tax books
 - Monthly automated tax compliance check of active customer records against Brazil's Federal Revenue registry, with mismatches on a dashboard
-- Power BI dashboards with Power Query and DAX measures tracking strategic KPIs, on star schema models
+- Power BI dashboards with Power Query and DAX measures tracking strategic KPIs, on star schema models, published to the Power BI Service with row-level security
 - Replaced a weekly manual SAP CSV extraction (about 4 hours) with a direct ODBC connection to a Databricks data lake, writing the SQL queries; the run became automated and takes under 1 hour (energy client)
 - Migrated and optimized 17 scripts, consolidating them into about 9
 - Technical coordination of 50+ projects across China, Brazil and Mexico
