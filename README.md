@@ -10,7 +10,7 @@ I'm a data analyst and data engineer with a Computer Engineering degree and 6+ y
 
 | Area | Tools |
 | --- | --- |
-| Analysis & BI | Dashboards and KPIs, Power BI, Power BI Service (workspaces, static and dynamic row-level security, Entra security groups), Power Query, calculation groups, PBIP and TMDL, DAX Studio and Performance Analyzer, Microsoft Fabric (Lakehouse, Direct Lake), advanced Excel, Tableau |
+| Analysis & BI | Dashboards and KPIs, Power BI, Power BI Service (workspaces, static and dynamic row-level security, Entra security groups), Power Query, calculation groups, PBIP and TMDL, DAX Studio and Performance Analyzer, composite models with DirectQuery and Import, Power Automate, Microsoft Fabric (Lakehouse, Direct Lake), advanced Excel, Tableau |
 | Languages | SQL, Python (Pandas, NumPy), DAX |
 | Data modeling | Medallion architecture, SQL views and CTEs, query optimization, star schema and SCD Type 2 |
 | Transformation & quality | dbt, DuckDB, data tests, automated data validation |
