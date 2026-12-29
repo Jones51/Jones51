@@ -33,10 +33,10 @@ How many business days does Brazil lose to national holidays each year? A Fabric
 
 <img alt="Power BI report of Brazilian national holidays: cards with holidays and business days for the selected year, holidays by year split into weekday and weekend, holidays by month and the list of holidays" src="images/fabric-holidays-dashboard.png" width="100%">
 
-### [Oil & Gas Dashboard](https://github.com/Jones51/oilGasDashboard)
-Where are oil and gas wells in Brazil concentrated? A Power BI dashboard over 29.8k wells, with data preparation in Python and Power Query, DAX data tests and a Power Automate notification flow.
+### [Bike-share Operations · Power BI, DirectQuery and Power Automate](https://github.com/Jones51/bike-share-operations)
+Which bike-share stations need a truck now? A Power BI composite model, with DirectQuery for live data and Import for history, over hourly CityBikes captures in Azure SQL. Power Automate flows capture, load and refresh the model, including a button inside the report.
 
-<img alt="Power BI dashboard of oil and gas wells in Brazil: wells per month and year, totals onshore and offshore, and wells by basin" src="images/oil-gas-dashboard.png" width="100%">
+<img alt="Power BI page of bike-share stations in São Paulo: stations that need a truck, a map of empty and full stations, and a ranked list with suggested moves" src="images/bike-share-live-operations.png" width="100%">
 
 ### [Sales Dashboard · Business KPIs](https://github.com/Jones51/claude-data-dashboard)
 Revenue, profit, margin and losses by channel and category against the previous year, for a fictitious online pet store. Google Sheets, JavaScript and D3.js, built with AI assistance (Claude).
